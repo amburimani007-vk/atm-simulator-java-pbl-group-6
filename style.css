@@ -1,0 +1,110 @@
+.root {
+    -fx-font-family: "System";
+    -fx-font-size: 14px;
+    -fx-background-color: #edf3f8;
+}
+.label { -fx-text-fill: #15283f; }
+.topbar { -fx-background-color: #0c2038; -fx-padding: 17 32; }
+.emblem {
+    -fx-background-color: #126d64;
+    -fx-background-radius: 13;
+    -fx-text-fill: white;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-alignment: center;
+    -fx-min-width: 46;
+    -fx-min-height: 46;
+}
+.brand { -fx-text-fill: #ffffff; -fx-font-size: 19px; -fx-font-weight: bold; }
+.brand-detail { -fx-text-fill: #bcccdc; -fx-font-size: 12px; }
+.header-badge {
+    -fx-background-color: #233b53;
+    -fx-text-fill: #e1edf5;
+    -fx-padding: 8 12;
+    -fx-background-radius: 20;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+.footer { -fx-padding: 12 32; -fx-border-color: #d6e0eb transparent transparent; }
+.small { -fx-font-size: 12px; -fx-text-fill: #4a6077; }
+.scroll-pane, .scroll-pane > .viewport { -fx-background-color: transparent; }
+.card, .tile, .dashboard-intro {
+    -fx-background-color: white;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #d7e2ee;
+    -fx-padding: 24;
+}
+.login-form { -fx-padding: 27; }
+.tile { -fx-padding: 12 20 15 20; }
+.dashboard-intro { -fx-padding: 20 24; }
+.hero {
+    -fx-background-color: linear-gradient(to bottom right, #142d4b, #0a4249);
+    -fx-background-radius: 16;
+    -fx-padding: 27;
+}
+.hero-title { -fx-text-fill: white; -fx-font-size: 36px; -fx-font-weight: bold; }
+.hero-kicker { -fx-text-fill: #91e5d6; -fx-font-size: 12px; -fx-font-weight: bold; }
+.hero-copy { -fx-text-fill: #d6e6f3; }
+.demo-box {
+    -fx-background-color: #213f55;
+    -fx-background-radius: 12;
+    -fx-padding: 13 16;
+}
+.demo { -fx-text-fill: white; -fx-font-size: 13px; }
+.money { -fx-text-fill: white; -fx-font-size: 49px; -fx-font-weight: bold; }
+.page-title { -fx-font-size: 34px; -fx-font-weight: bold; }
+.heading { -fx-font-size: 28px; -fx-font-weight: bold; }
+.eyebrow { -fx-text-fill: #087066; -fx-font-size: 12px; -fx-font-weight: bold; }
+.muted { -fx-text-fill: #4a6077; }
+.field-label { -fx-font-weight: bold; -fx-font-size: 13px; }
+.text-field {
+    -fx-background-color: #f6f9fc;
+    -fx-background-radius: 9;
+    -fx-border-color: #bdccdc;
+    -fx-border-radius: 9;
+    -fx-padding: 9 12;
+    -fx-prompt-text-fill: #62758a;
+}
+.text-field:focused { -fx-border-color: #08796c; -fx-background-color: white; }
+.button {
+    -fx-background-radius: 9;
+    -fx-border-radius: 9;
+    -fx-font-weight: bold;
+    -fx-padding: 9 17;
+    -fx-cursor: hand;
+}
+.button:focused { -fx-border-color: #297cc0; }
+.primary { -fx-background-color: #096b60; -fx-text-fill: white; }
+.primary:hover { -fx-background-color: #07574e; }
+.secondary { -fx-background-color: #e7eff7; -fx-text-fill: #15334f; }
+.secondary:hover { -fx-background-color: #d8e7f5; }
+.back { -fx-background-color: #e1ebf4; -fx-text-fill: #15334f; }
+.tile-action {
+    -fx-background-color: #e4f4f0;
+    -fx-text-fill: #0a6158;
+    -fx-font-size: 15px;
+    -fx-padding: 7 11;
+}
+.tile-action:hover { -fx-background-color: #cbebe4; }
+.status { -fx-background-radius: 8; -fx-padding: 9 12; }
+.success { -fx-background-color: #dff4e9; -fx-text-fill: #1c6242; }
+.error { -fx-background-color: #fce9eb; -fx-text-fill: #962b3d; }
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #d7e2ee;
+    -fx-border-radius: 12;
+    -fx-background-radius: 12;
+    -fx-padding: 5;
+    -fx-fixed-cell-size: 41;
+    -fx-font-size: 12px;
+}
+.table-view .column-header-background { -fx-background-color: #e5edf6; }
+.table-view .column-header { -fx-background-color: transparent; -fx-pref-height: 36; }
+.table-column { -fx-alignment: center-left; -fx-padding: 0 8; }
+.table-row-cell:odd { -fx-background-color: #f4f8fb; }
+.table-row-cell:selected { -fx-background-color: #ccebe5; }
+.table-row-cell:selected .table-cell { -fx-text-fill: #15283f; }
+.dialog-pane .header-panel { -fx-background-color: #e5f1f4; }
+.dialog-pane .button { -fx-background-color: #dbe9f1; -fx-text-fill: #15334f; }
+.dialog-pane .button:default { -fx-background-color: #096b60; -fx-text-fill: white; }
